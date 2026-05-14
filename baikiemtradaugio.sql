@@ -120,6 +120,8 @@ FROM Enrollment e
 INNER JOIN Student s ON s.StudentID = e.StudentID
 INNER JOIN Department d ON d.StudentId = s.StudentID
 WHERE d.DeptName = 'Information Technology'
+AND e.CourseID = 'C00001'
+WITH CHECK OPTION ; 
 
 
 
